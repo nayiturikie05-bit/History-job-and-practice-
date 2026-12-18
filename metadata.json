@@ -1,0 +1,8 @@
+{
+  "name": "History Job & Practice Pro",
+  "description": "Global history education, practical training simulations, digital archives, cultural heritage preservation, and verified career marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
